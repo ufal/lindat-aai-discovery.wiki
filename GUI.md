@@ -8,10 +8,10 @@ Introduction
 
 In order to use the common login capabilities, you need to complete several steps.
 
-1.  Create login/logout code for you webapplication. When the user logs in you will receive (either in environment or in http headers) a bunch of attributes about him (eg. name, email), so the logged in state should be based on these. For more details see [[Shibboleth Section | GUI#Shibbolethvariables]]
+1.  Create login/logout code for you webapplication. When the user logs in you will receive (either in environment or in http headers) a bunch of attributes about him (eg. name, email), so the logged in state should be based on these. For more details see [[Shibboleth Section | GUI#Shibboleth-variables]]
 2.  You need to tell apache that the code created in previous step is interested in shibboleths attributes. see [[Apache section | GUI#Apache]]
 3.  You need to include various files (.css,.js) for the gui. see [[includes section|GUI#Includes]]
-4.  Last you need to do service specific setup for the gui. At least you must fill the url of the login code, you also might want to set a display name. see [[Service specific configuration|GUI#Servicespecificconfiguration]]
+4.  Last you need to do service specific setup for the gui. At least you must fill the url of the login code, you also might want to set a display name. see [[Service specific configuration|GUI#Service-specific-configuration]]
 
 Most of the sections contain example setup done for the repository, so whenever you see **/shibboleth-login** or **/aai\_test.cgi** you have to **use your own login url instead**.
 
