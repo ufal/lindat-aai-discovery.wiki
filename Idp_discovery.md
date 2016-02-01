@@ -1,7 +1,14 @@
 Idp discovery
 =============
 
-When you are accessing a protected resource a session must be started. What happens (when accessing a protected resource) is configured in shibboleth2.xml under SessionInitiator. In our case you are shown a page that lets you select an IDP. This page can be provided by various entities (eg. eduid.cz, clarin.eu, dfn...), but in order to list all IDPs that are allowed in our configuration, we have to provide our own.
+When you are accessing a protected resource a session must be started. What happens (when accessing a protected resource) is configured in shibboleth2.xml under SessionInitiator or SSO element in newer versions
+```
+<SSO discoveryProtocol="SAMLDS" discoveryURL=".../discovery.html" relayState="cookie">
+              SAML2 SAML1
+            </SSO>
+
+```
+. In our case you are shown a page that lets you select an IDP. This page can be provided by various entities (eg. eduid.cz, clarin.eu, dfn...), but in order to list all IDPs that are allowed in our configuration, we have to provide our own.
 
 One other parameter that is passed around (except for the selected IDP) is the url of the protected resource. That's where you want to **return** to with started session.
 
